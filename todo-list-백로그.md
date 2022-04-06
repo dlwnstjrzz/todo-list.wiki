@@ -10,4 +10,4 @@
 6. 유저는 목록별로 할 일 개수를 확인할 수 있다.
 
 ## 태스크
-[스토리1] #4
+[스토리1](https://github.com/dlwnstjrzz/todo-list/issues/6#issue-1193220885)
