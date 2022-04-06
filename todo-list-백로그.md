@@ -13,6 +13,8 @@
 ### [스토리1](https://github.com/dlwnstjrzz/todo-list/issues/8#issue-1193220885)
 ### [스토리2]
 ### [스토리3]
+![image](https://user-images.githubusercontent.com/95525638/161921440-b6792c0c-60d1-4407-af98-a3f333f0cbe0.png)
+
 ### [스토리4]
 ### [스토리5]
 ### [스토리6]
